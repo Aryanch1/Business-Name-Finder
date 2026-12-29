@@ -7,3 +7,5 @@ Gives name ideas for a new business from its type, place and the vibe the user w
 Use the `/business-name-finder` command followed by the details the skill needs, or say "Name ideas for my business" or "Help me name my shop".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
